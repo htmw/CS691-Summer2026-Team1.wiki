@@ -24,4 +24,27 @@ This app is currently being trained exclusively on Pace University's curriculum 
 The success of the MVP will be determined by the frequency of utilization of the app by students and academic advisors. We will expect increased usage of the app during class registration periods, followed by a drop-off after the registration deadline for classes. Success will also be measured by repeat use, so if students or academic advisors stop using the app after the first few registration periods in which we expect usage of the app, then that is a potential indication of failure.
 
 ## Assumptions and Risks
-In the MVP rollout, we will be introducing this app to a small set of potential users, which include students and academic advisors. Because this app will rely on an API key from Google AI Studio, which is currently in the Free tier, we will be assuming that the small set of initial users will not utilize the API excessively. The potential consequence for this is that the AI becomes completely unavailable temporarily as a result of excessive API usage. For this reason, if this app were to be expanded to a larger user base, the API would need to be upgraded to a paid tier which allows increased utilization. 
+In the MVP rollout, we will be introducing this app to a small set of potential users, which include students and academic advisors. Because this app will rely on an API key from Google AI Studio, which is currently in the Free tier, we will be assuming that the small set of initial users will not utilize the API excessively. The potential consequence for this is that the AI becomes completely unavailable temporarily as a result of excessive API usage. For this reason, if this app were to be expanded to a larger user base, the API would need to be upgraded to a paid tier which allows increased utilization.
+
+## Timeline and Milestones
+### Sprint 0 - May 21 to June 14
+- Minimum viable product defined (Charles/Tara)
+- Create user personas (Bella/Anndeen)
+- Create team roles (All)
+- Establish weekly meetings (All)
+- Setup GitHub and Wiki page (Charles)
+- Deliverable 1 - Put together in PPT and video (James)
+- Create Schedule (Younes/James)
+- Create user stories (All)
+### Sprint 1 - June 14 to July 13
+- Design app (Frontend)
+- Create homepage (Frontend)
+- Setup Email JavaScript (Frontend)
+- Stylize website (Frontend)
+- Deploy to web server (Frontend)
+- Create Python web server (Backend)
+- Connect to AWS S3 (Backend)
+- Implement user account creation (Backend)
+- Setup AI integration (Backend)
+- Create Agile Board (SCRUM Master)
+### Sprint 2 - July 13 to August 12
