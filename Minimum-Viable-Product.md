@@ -48,3 +48,4 @@ In the MVP rollout, we will be introducing this app to a small set of potential 
 - Setup AI integration (Backend)
 - Create Agile Board (SCRUM Master)
 ### Sprint 2 - July 13 to August 12
+- Connect frontend to backend (frontend and backend team)
