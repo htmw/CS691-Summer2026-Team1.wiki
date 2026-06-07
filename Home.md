@@ -21,3 +21,4 @@ Academic advising currently works in a manner that adversely affects academic ad
 - Python
 - Gemini (through Google AI Studio)
 - GitHub
+- AWS
