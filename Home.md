@@ -19,6 +19,9 @@ Academic advising currently works in a manner that adversely affects academic ad
 
 ## Languages and Tools
 - Python
+- JavaScript
+- HTML
+- CSS
 - Gemini (through Google AI Studio)
 - GitHub
 - AWS
