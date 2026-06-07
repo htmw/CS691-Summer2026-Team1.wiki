@@ -9,8 +9,8 @@ Academic advising currently works in a manner that adversely affects academic ad
 ## Team Members
 
 - Anndeen Daley - Data Engineer/Database Administrator
-- Tara Edney
-- Bella Gerken
+- Tara Edney - Frontend Visualization Engineer
+- Bella Gerken - AI/NLP Integration Engineer
 - Younes Roumila - Backend Optimization Engineer/Algorithm Lead
 - James Simpson - Product Owner/Scrum Master
 - Charles Varga - DevOps Engineer/Technical Architect
