@@ -20,17 +20,24 @@ Academic advising currently works in a manner that adversely affects academic ad
 ## Languages and Tools
 - HTML <img width="45" height="45" alt="HTML5_logo" src="https://github.com/user-attachments/assets/8d954675-4cf5-4ea4-9eed-7b6d9cdad175" />
 
+
 - CSS <img width="52" height="52" alt="CSS3_logo" src="https://github.com/user-attachments/assets/67df289c-e7a2-4382-a107-344fd33fc9c0" />
+
 
 - React <img width="50" height="45.53" alt="react_logo" src="https://github.com/user-attachments/assets/603891bf-f611-4c4a-bf70-38f2c3f56afb" />
 
+
 - JavaScript <img width="50" height="50" alt="javascript_logo" src="https://github.com/user-attachments/assets/7589d243-2496-4b98-9b6e-91d25298fb93" />
+
 
 - Python <img width="50" height="50" alt="python_logo" src="https://github.com/user-attachments/assets/b12095ef-d448-42b0-8aff-bc9f633cdec6" />
 
-- AWS  <img width="50" height="29.95" alt="amazon_web_services_logo svg" src="https://github.com/user-attachments/assets/4227409e-cba8-4085-885c-67a2ef5f677d" />
 
 - Gemini (through Google AI Studio) <img width="50" height="50" alt="google_gemini_logo" src="https://github.com/user-attachments/assets/3b333623-f4de-48d0-8ea9-0deffb2621a6" />
+
+
+- AWS  <img width="50" height="50" alt="2944772" src="https://github.com/user-attachments/assets/24e51195-c957-499c-b975-3303a48f9eb1" />
+
 
 - GitHub <img width="50" height="50" alt="github_logo" src="https://github.com/user-attachments/assets/b07fa279-b37a-40c1-a856-a5bf02fd3d52" />
 
