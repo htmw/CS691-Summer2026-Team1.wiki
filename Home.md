@@ -41,3 +41,6 @@ Academic advising currently works in a manner that adversely affects academic ad
 
 - GitHub <img width="50" height="50" alt="github_logo" src="https://github.com/user-attachments/assets/b07fa279-b37a-40c1-a856-a5bf02fd3d52" />
 
+## Sprint 0
+[Video Presentation](https://youtube.com/watch?v=bgK02ubcpDo&feature=youtu.be)
+
