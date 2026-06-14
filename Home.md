@@ -46,4 +46,4 @@ Academic advising currently works in a manner that adversely affects academic ad
 
 [Intelligent Academic Path Optimizer - FINAL.pptx](https://github.com/user-attachments/files/28921601/Intelligent.Academic.Path.Optimizer.-.FINAL.pptx)
 
-[Team Working Agreement.docx](https://github.com/user-attachments/files/28921602/Team.Working.Agreement.docx)
+[Team Working Agreement.pdf](https://github.com/user-attachments/files/28921610/Team.Working.Agreement.pdf)
