@@ -91,7 +91,7 @@ Academic advising currently works in a manner that adversely affects academic ad
 </table>
 
 ## Sprint 0
-[Video Presentation](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Sprint%200%20Presentation%20DOWNSCALED%20.mp4)
+[Video Presentation](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Sprint%200%20Presentation%20DOWNSCALED%20.mp4) [Youtube Link] (https://youtube.com/watch?v=bgK02ubcpDo&feature=youtu.be)
 
 [Intelligent Academic Path Optimizer - FINAL.pptx](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Intelligent.Academic.Path.Optimizer.-.FINAL.pptx)
 
