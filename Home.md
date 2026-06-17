@@ -20,7 +20,7 @@ Academic advising currently works in a manner that adversely affects academic ad
     </td>
     <td align="center" width="33%">
       <strong>Bella Gerken</strong><br>AI/NLP Integration Engineer<br>
-      <em>(no portrait)</em>
+      <img src="https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/portraits/bella-gerken.jpeg" width="150">
     </td>
   </tr>
   <tr>
