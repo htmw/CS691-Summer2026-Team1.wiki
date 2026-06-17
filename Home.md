@@ -29,11 +29,11 @@ Academic advising currently works in a manner that adversely affects academic ad
       <img src="https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/younes-roumila.jpg" width="150">
     </td>
     <td align="center" width="33%">
-      <strong>James Simpson</strong><br>Product Owner/Scrum Master<br>
+      <strong>James Simpson</strong><br>Product Owner/Scrum Master/QA<br>
       <img src="https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/james-simpson.png" width="150">
     </td>
     <td align="center" width="33%">
-      <strong>Charles Varga</strong><br>DevOps Engineer/Technical Architect<br>
+      <strong>Charles Varga</strong><br>DevOps Engineer/Technical Architect/QA<br>
       <img src="https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/charles-varga.JPG" width="150">
     </td>
   </tr>
