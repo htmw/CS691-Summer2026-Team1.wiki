@@ -98,6 +98,8 @@ Academic advising currently works in a manner that adversely affects academic ad
 [Team Working Agreement.pdf](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Team%20Working%20Agreement.pdf)
 
 ## Sprint 1
+
 [Planning Meeting](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Sprint%201%20Planning%20Session.mp4) [YouTube Link](https://www.youtube.com/watch?v=o9L7gahv2Tk)
+
 
 [Sprint 1 Planning & Meeting.pptx](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Planning%20%26%20Meeting.pptx)
