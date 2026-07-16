@@ -108,4 +108,4 @@ Academic advising currently works in a manner that adversely affects academic ad
 [Sprint 1 Retrospective](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4)
 
 
-[Sprint 1 Retrospective PowerPoint]
+[Sprint 1 Retrospective PowerPoint](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Copy%20of%20EDIT_Sprint%201%20Presentation%20%26%20Retrospective.pptx)
