@@ -143,4 +143,4 @@ The team maintains a working agreement covering meeting cadence and location, ex
 - **View Test Cases Spreadsheet as Excel Workbook** — _TODO: add link_
 
 ### AI Disclosure
-Claude Cowork was used to organize the Wiki page into a format that meets checklist requirements. The model used was Opus 4.8.
+- **Claude Cowork was used to organize the Wiki page into a format that meets checklist requirements. The model used was Opus 4.8.**
