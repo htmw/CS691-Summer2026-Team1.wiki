@@ -1,54 +1,33 @@
 # Intelligent Academic Path Optimizer
+
 An application designed to build out an academic curriculum for Pace University students
 
 ## Project Description
+
 The Intelligent Academic Path Optimizer is an application designed to streamline the academic advising workflow. It makes use of AI to facilitate decision-making when generating a conflict-free academic schedule for students. By utilizing the constraint satisfaction problem algorithms and predictive modeling, the application dynamically outputs the most efficient path to graduation based on specific student parameters.
 
 Academic advising currently works in a manner that adversely affects academic advisors' bandwidth and also forces students to rely on the limited availability of single academic advisors when deciding which classes to take. The intelligent academic path optimizer optimizes this flow so that students can select classes more quickly and in a more informed manner, while also benefiting academic advisors who can then shift their focus to high-level academic and career advice.
 
 ## Team Members
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Anndeen Daley</strong><br>Data Engineer/Database Administrator<br>
-      <img src="https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/anndeen-daley.jpg" width="150">
-    </td>
-    <td align="center" width="33%">
-      <strong>Tara Edney</strong><br>Frontend Visualization Engineer<br>
-      <img src="https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/tara-edney.jpg" width="150">
-    </td>
-    <td align="center" width="33%">
-      <strong>Bella Gerken</strong><br>AI/NLP Integration Engineer<br>
-      <img src="https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/portraits/bella-gerken.jpeg" width="150">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Younes Roumila</strong><br>Backend Optimization Engineer/Algorithm Lead<br>
-      <img src="https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/younes-roumila.jpg" width="150">
-    </td>
-    <td align="center" width="33%">
-      <strong>James Simpson</strong><br>Product Owner/Scrum Master/QA<br>
-      <img src="https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/james-simpson.png" width="150">
-    </td>
-    <td align="center" width="33%">
-      <strong>Charles Varga</strong><br>DevOps Engineer/Technical Architect/QA<br>
-      <img src="https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/charles-varga.JPG" width="150">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Henry Wong</strong><br>Advisor<br>
-      <img src="https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/Henry-Wong.png.webp" width="150">
-    </td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
-
+| **Anndeen Daley** – Data Engineer/Database Administrator | **Tara Edney** – Frontend Visualization Engineer | **Bella Gerken** – AI/NLP Integration Engineer |
+| --- | --- | --- |
+| ![](https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/anndeen-daley.jpg) | ![](https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/tara-edney.jpg) | ![](https://github.com/htmw/CS691-Summer2026-Team1/raw/main/Documents/portraits/bella-gerken.jpeg) |
+| **Younes Roumila** – Backend Optimization Engineer/Algorithm Lead | **James Simpson** – Product Owner/Scrum Master/QA | **Charles Varga** – DevOps Engineer/Technical Architect/QA |
+| ![](https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/younes-roumila.jpg) | ![](https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/james-simpson.png) | ![](https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/charles-varga.JPG) |
+| **Henry Wong** – Advisor | | |
+| ![](https://raw.githubusercontent.com/htmw/CS691-Summer2026-Team1/main/Documents/portraits/Henry-Wong.png.webp) | | |
 
 ## Project Design
+
+The Intelligent Academic Path Optimizer is built as a web application with a clear separation between a presentation layer, an application/optimization layer, and a data and AI layer.
+
+- **Frontend (presentation layer):** A React single-page application styled with HTML and CSS provides the user interface. Students select their major and level (undergraduate or graduate), enter their academic needs through a text input, and view the recommended course sequence. A feedback mechanism lets users flag incorrect or hallucinated AI output.
+- **Backend (application/optimization layer):** A Python web server handles requests, user account creation, and the core scheduling logic. The optimizer models course selection as a Constraint Satisfaction Problem (CSP), combining curriculum rules and prerequisites with predictive modeling to produce a conflict-free, most-efficient path to graduation.
+- **AI/NLP integration:** Google Gemini (via Google AI Studio) interprets free-text student needs and supports decision-making when generating recommendations.
+- **Data & infrastructure:** Course and curriculum data along with generated artifacts are stored in AWS S3. The application is deployed to a web server, with source control and CI managed through GitHub.
+
+> _Note: See the Architecture Diagram section below for the Conceptual and Sequence diagrams._
 
 ## Languages and Tools
 <table>
@@ -90,28 +69,75 @@ Academic advising currently works in a manner that adversely affects academic ad
   </tr>
 </table>
 
-## Sprint 0
-[Video Presentation](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Sprint%200%20Presentation%20DOWNSCALED%20.mp4) [Youtube Link](https://youtube.com/watch?v=bgK02ubcpDo&feature=youtu.be)
 
-[Intelligent Academic Path Optimizer - FINAL.pptx](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Intelligent.Academic.Path.Optimizer.-.FINAL.pptx) [PDF format](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Intelligent%20Academic%20Path%20Optimizer.pptx.pdf)
+_Icons: refer to https://devicon.dev_
 
-[Team Working Agreement.pdf](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Team%20Working%20Agreement.pdf)
+## CS691 Deliverables
 
-## Sprint 1
+### Presentations (Sprint Reviews)
 
-[Planning Meeting](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Sprint%201%20Planning%20Session.mp4) [YouTube Link](https://www.youtube.com/watch?v=o9L7gahv2Tk)
+#### Sprint 0
 
+- **1a) Watch Deliverable 1 Presentation Video** — [YouTube](https://youtube.com/watch?v=bgK02ubcpDo&feature=youtu.be)
+- **Download Deliverable 1 Presentation Video** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Sprint%200%20Presentation%20DOWNSCALED%20.mp4)
+- **1b) Deliverable 1 Presentation Slide as PowerPoint** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Intelligent.Academic.Path.Optimizer.-.FINAL.pptx)
+- **Deliverable 1 Presentation Slide as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Intelligent%20Academic%20Path%20Optimizer.pptx.pdf)
 
-[Sprint 1 Planning & Meeting.pptx](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Planning%20%26%20Meeting.pptx)
+#### Sprint 1
 
+- **2a) Watch Deliverable 2 Presentation Video** — _TODO: add YouTube link for the Sprint 1 Presentation & Retrospective video_
+- **Download Deliverable 2 Presentation Video** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4)
+- **2b) Deliverable 2 Presentation Slide as PowerPoint** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Copy%20of%20EDIT_Sprint%201%20Presentation%20%26%20Retrospective.pptx)
+- **Deliverable 2 Presentation Slide as PDF** — _TODO: add PDF export of the Deliverable 2 slides on GitHub_
+- **2c) Prototype** — _TODO: add link to the prototype_
+- **2d) Demo** — _TODO: add demo link (both YouTube and GitHub)_
+- **2e) Sprint 1 Source Code** — [GitHub repository](https://github.com/htmw/CS691-Summer2026-Team1)
 
-[Sprint 1 Retrospective](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4)
+### Sprint Burndown Charts and Completed Tasks
 
+- **Sprint 0 Completed Tasks** — _TODO: add link to the Sprint 0 burndown chart and completed tasks/stories_
+- **Sprint 1 Burndown Chart and Completed Tasks** — _TODO: add link to the Sprint 1 burndown chart and completed tasks/stories_
 
-[Sprint 1 Retrospective PowerPoint](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Copy%20of%20EDIT_Sprint%201%20Presentation%20%26%20Retrospective.pptx)
+### Sprint Planning
 
-## Sprint 2
+- **Sprint 1 Planning (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Sprint%201%20Planning%20Session.mp4) · [YouTube](https://www.youtube.com/watch?v=o9L7gahv2Tk) · [Slides (PPTX)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Planning%20%26%20Meeting.pptx)
+- **Sprint 2 Planning (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning-20260717_200538-Meeting%20Recording.mp4) · [YouTube](https://www.youtube.com/watch?v=HC-akCiAtB4) · [Slides (PPTX)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning%20Meeting.pptx)
 
-[Planning Meeting](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning-20260717_200538-Meeting%20Recording.mp4) [YouTube Link](https://www.youtube.com/watch?v=HC-akCiAtB4)
+### Retrospectives
 
-[Sprint 2 Planning Meeting.pptx](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning%20Meeting.pptx)
+- **Sprint 1 Retrospective (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4) · _TODO: add YouTube link_
+
+### Team Working Agreement
+
+The team maintains a working agreement covering meeting cadence and location, expectations for committing work on time, how missed commitments are handled, and how teammates hold one another accountable so that work is not left to a single person right before a deadline.
+
+- **Team Working Agreement as Word Document** — _TODO: add link to the .docx version on GitHub_
+- **Team Working Agreement as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Team%20Working%20Agreement.pdf)
+
+### Architecture Diagram
+
+- **Conceptual Diagram** — _TODO: add link to the Conceptual Architecture Diagram on GitHub_
+- **Sequence Diagram** — _TODO: add link to the Sequence Diagram on GitHub_
+
+## Additional Project Artifacts
+
+### Product Personas (at least 3)
+
+- **Persona 1** — _TODO: add link_
+- **Persona 2** — _TODO: add link_
+- **Persona 3** — _TODO: add link_
+
+### User Stories w/ Acceptance Criteria
+
+- **View User Stories Spreadsheet as PDF** — _TODO: add link_
+- **View User Stories Spreadsheet as Excel Workbook** — _TODO: add link_
+
+### Acceptance Criteria
+
+- **View Acceptance Criteria Spreadsheet as PDF** — _TODO: add link_
+- **View Acceptance Criteria Spreadsheet as Excel Workbook** — _TODO: add link_
+
+### Application Test Cases
+
+- **View Test Cases Spreadsheet as PDF** — _TODO: add link_
+- **View Test Cases Spreadsheet as Excel Workbook** — _TODO: add link_
