@@ -111,7 +111,7 @@ _Icons: refer to https://devicon.dev_
 
 The team maintains a working agreement covering meeting cadence and location, expectations for committing work on time, how missed commitments are handled, and how teammates hold one another accountable so that work is not left to a single person right before a deadline.
 
-- **Team Working Agreement as Word Document** — _TODO: add link to the .docx version on GitHub_
+- **Team Working Agreement as Word Document** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Team%20Working%20Agreement.docx)
 - **Team Working Agreement as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Team%20Working%20Agreement.pdf)
 
 ### Architecture Diagram
