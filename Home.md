@@ -109,3 +109,9 @@ Academic advising currently works in a manner that adversely affects academic ad
 
 
 [Sprint 1 Retrospective PowerPoint](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Copy%20of%20EDIT_Sprint%201%20Presentation%20%26%20Retrospective.pptx)
+
+## Sprint 2
+
+[Planning Meeting](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning-20260717_200538-Meeting%20Recording.mp4) [YouTube Link](https://www.youtube.com/watch?v=HC-akCiAtB4)
+
+[Sprint 2 Planning Meeting.pptx](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning%20Meeting.pptx)
