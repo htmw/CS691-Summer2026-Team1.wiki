@@ -85,10 +85,10 @@ _Icons: refer to https://devicon.dev_
 
 #### Sprint 1
 
-- **2a) Watch Deliverable 2 Presentation Video** — _TODO: add YouTube link for the Sprint 1 Presentation & Retrospective video_
+- **2a) Watch Deliverable 2 Presentation Video** — [YouTube](https://www.youtube.com/watch?v=ovlv6IYbElw)
 - **Download Deliverable 2 Presentation Video** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4)
 - **2b) Deliverable 2 Presentation Slide as PowerPoint** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Copy%20of%20EDIT_Sprint%201%20Presentation%20%26%20Retrospective.pptx)
-- **Deliverable 2 Presentation Slide as PDF** — _TODO: add PDF export of the Deliverable 2 slides on GitHub_
+- **Deliverable 2 Presentation Slide as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.pdf)
 - **2c) Prototype** — _TODO: add link to the prototype_
 - **2d) Demo** — _TODO: add demo link (both YouTube and GitHub)_
 - **2e) Sprint 1 Source Code** — [GitHub repository](https://github.com/htmw/CS691-Summer2026-Team1)
@@ -105,7 +105,7 @@ _Icons: refer to https://devicon.dev_
 
 ### Retrospectives
 
-- **Sprint 1 Retrospective (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4) · _TODO: add YouTube link_
+- **Sprint 1 Retrospective (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4) · [YouTube](https://www.youtube.com/watch?v=ovlv6IYbElw)
 
 ### Team Working Agreement
 
@@ -116,20 +116,20 @@ The team maintains a working agreement covering meeting cadence and location, ex
 
 ### Architecture Diagram
 
-- **Conceptual Diagram** — _TODO: add link to the Conceptual Architecture Diagram on GitHub_
+- **Conceptual Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Comprehensive%20Systems%20Architecture.png)
 - **Sequence Diagram** — _TODO: add link to the Sequence Diagram on GitHub_
 
 ## Additional Project Artifacts
 
-### Product Personas (at least 3)
+### Product Personas
 
-- **Persona 1** — _TODO: add link_
-- **Persona 2** — _TODO: add link_
-- **Persona 3** — _TODO: add link_
+- **William Court, Student** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Student.pdf)
+- **Isabelle Johnson, Advisor** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Advisor.pdf)
+- **Michael Rodriguez, Administrator** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Administrator.pdf)
 
 ### User Stories w/ Acceptance Criteria
 
-- **View User Stories Spreadsheet as PDF** — _TODO: add link_
+- **View User Stories Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint1_UserStories-Bella.pdf)
 - **View User Stories Spreadsheet as Excel Workbook** — _TODO: add link_
 
 ### Acceptance Criteria
