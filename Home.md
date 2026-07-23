@@ -127,20 +127,20 @@ The team maintains a working agreement covering meeting cadence and location, ex
 - **Isabelle Johnson, Advisor** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Advisor.pdf)
 - **Michael Rodriguez, Administrator** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Administrator.pdf)
 
-### User Stories w/ Acceptance Criteria
+### User Stories
 
 - **View User Stories Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint1_UserStories-Bella.pdf)
-- **View User Stories Spreadsheet as Excel Workbook** — _TODO: add link_
+- **View User Stories Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint1_UserStories-Bella.xlsx)
 
 ### Acceptance Criteria
 
-- **View Acceptance Criteria Spreadsheet as PDF** — _TODO: add link_
-- **View Acceptance Criteria Spreadsheet as Excel Workbook** — _TODO: add link_
+- **View Acceptance Criteria Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AIExtraction_Acceptance_Criteria-Bella_pdf.pdf)
+- **View Acceptance Criteria Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AIExtraction_Acceptance_Criteria-Bella.xlsx)
 
 ### Application Test Cases
 
-- **View Test Cases Spreadsheet as PDF** — _TODO: add link_
-- **View Test Cases Spreadsheet as Excel Workbook** — _TODO: add link_
+- **View Test Cases Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AIExtraction_Test_Cases-Bella_pdf.pdf)
+- **View Test Cases Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AIExtraction_Test_Cases-Bella.xlsx)
 
 ### AI Disclosure
 - **Claude Cowork was used to organize the Wiki page into a format that meets checklist requirements. The model used was Opus 4.8.**
