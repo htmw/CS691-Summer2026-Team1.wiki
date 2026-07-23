@@ -95,8 +95,8 @@ _Icons: refer to https://devicon.dev_
 
 ### Sprint Burndown Charts and Completed Tasks
 
-- **Sprint 0 Burndown Chart and Completed Tasks** — _TODO: add link to the Sprint 0 burndown chart and completed tasks/stories_
-- **Sprint 1 Burndown Chart and Completed Tasks** — _TODO: add link to the Sprint 1 burndown chart and completed tasks/stories_
+- **Sprint 0 Burndown Chart and Completed Tasks** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Sprint%200%20Tasks%20%26%20Burn%20Rate.xlsx)
+- **Sprint 1 Burndown Chart and Completed Tasks** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Tasks%20%26%20Burn%20Rate.xlsx)
 
 ### Sprint Planning
 
