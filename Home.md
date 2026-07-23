@@ -117,7 +117,7 @@ The team maintains a working agreement covering meeting cadence and location, ex
 ### Architecture Diagram
 
 - **Conceptual Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Comprehensive%20Systems%20Architecture.png)
-- **Sequence Diagram** — _TODO: add link to the Sequence Diagram on GitHub_
+- **Sequence Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sequence_Diagram.png)
 
 ## Additional Project Artifacts
 
