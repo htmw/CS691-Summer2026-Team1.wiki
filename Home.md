@@ -2,6 +2,8 @@
 
 An application designed to build out an academic curriculum for Pace University students
 
+> **Note on sprint structure:** Because CS691 runs on a compressed summer schedule, **Sprint 2 and Sprint 3 have been merged into a single combined sprint.** Deliverable 3 and Deliverable 4 artifacts are therefore produced together; each is listed under its own heading below so that every checklist item remains individually traceable.
+
 ## Project Description
 
 The Intelligent Academic Path Optimizer is an application designed to streamline the academic advising workflow. It makes use of AI to facilitate decision-making when generating a conflict-free academic schedule for students. By utilizing the constraint satisfaction problem algorithms and predictive modeling, the application dynamically outputs the most efficient path to graduation based on specific student parameters.
@@ -27,7 +29,7 @@ The Intelligent Academic Path Optimizer is built as a web application with a cle
 - **AI/NLP integration:** Google Gemini (via Google AI Studio) interprets free-text student needs and supports decision-making when generating recommendations.
 - **Data & infrastructure:** Course and curriculum data along with generated artifacts are stored in AWS S3. The application is deployed to a web server, with source control and CI managed through GitHub.
 
-> _Note: See the Architecture Diagram section below for the Conceptual and Sequence diagrams._
+> _Note: See the Architecture Diagram section below for the Conceptual, Sequence, Class, and Use Case diagrams._
 
 ## Languages and Tools
 <table>
@@ -72,6 +74,35 @@ The Intelligent Academic Path Optimizer is built as a web application with a cle
 
 _Icons: refer to https://devicon.dev_
 
+## Intelligent Academic Path Optimizer Final Artifacts
+
+### Final MVP Demo
+
+- **Watch MVP Demo Video** — _TODO: YouTube link (max 20 min)_
+- **Download MVP Demo Video** — _TODO: GitHub link (max 20 min)_
+
+### Application Manuals
+
+#### User Manual
+
+- **View User Manual as PDF** — _TODO: GitHub link_
+- **Download User Manual as Word Document** — _TODO: GitHub link_
+
+#### Deployment Manual
+
+- **View Deployment Manual as PDF** — _TODO: GitHub link_
+- **Download Deployment Manual as Word Document** — _TODO: GitHub link_
+
+#### API Documentation
+
+- **View API Documentation as PDF** — _TODO: GitHub link_
+- **Download API Documentation as Word Document** — _TODO: GitHub link_
+
+#### Intelligent Academic Path Optimizer Technical Paper
+
+- **View Technical Paper as PDF** — _TODO: GitHub link_
+- **Download Technical Paper as Word Document** — _TODO: GitHub link_
+
 ## CS691 Deliverables
 
 ### Presentations (Sprint Reviews)
@@ -93,19 +124,43 @@ _Icons: refer to https://devicon.dev_
 - **2d) Demo** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint1FrontEndPresent.mp4) · [YouTube](https://www.youtube.com/watch?v=4yv4dSYWvjY)
 - **2e) Sprint 1 Source Code** — [GitHub repository](https://github.com/htmw/CS691-Summer2026-Team1)
 
+#### Sprint 2
+
+> _Sprint 2 and Sprint 3 were merged into a single combined sprint. The Deliverable 3 artifacts below are drawn from that combined sprint._
+
+- **3a) Watch Deliverable 3 Presentation Video** — _TODO: YouTube link (max 20 min)_
+- **Download Deliverable 3 Presentation Video** — _TODO: GitHub link (max 20 min)_
+- **3b) Deliverable 3 Presentation Slide as PowerPoint** — _TODO: GitHub link_
+- **Deliverable 3 Presentation Slide as PDF** — _TODO: GitHub link_
+- **3c) Demo** — _TODO: YouTube link · GitHub link_
+- **3d) Sprint 2 Source Code** — _TODO: link to the Sprint 2 source code (tag/branch/commit)_
+
+#### Sprint 3
+
+- **4a) Watch Deliverable 4 Presentation Video** — _TODO: YouTube link (max 20 min)_
+- **Download Deliverable 4 Presentation Video** — _TODO: GitHub link (max 20 min)_
+- **4b) Deliverable 4 Presentation Slide as PowerPoint** — _TODO: GitHub link_
+- **Deliverable 4 Presentation Slide as PDF** — _TODO: GitHub link_
+- **4c) MVP Demo** — _TODO: YouTube link · GitHub link_
+- **4d) MVP Source Code** — _TODO: link to the final MVP source code (tag/release)_
+
 ### Sprint Burndown Charts and Completed Tasks
 
 - **Sprint 0 Burndown Chart and Completed Tasks** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Sprint%200%20Tasks%20%26%20Burn%20Rate.xlsx)
 - **Sprint 1 Burndown Chart and Completed Tasks** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Tasks%20%26%20Burn%20Rate.xlsx)
+- **Sprint 2 Burndown Chart and Completed Tasks** — _TODO: GitHub link_
+- **Sprint 3 Burndown Chart and Completed Tasks** — _TODO: GitHub link_
 
 ### Sprint Planning
 
 - **Sprint 1 Planning (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Sprint%201%20Planning%20Session.mp4) · [YouTube](https://www.youtube.com/watch?v=o9L7gahv2Tk) · [Slides (PPTX)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Planning%20%26%20Meeting.pptx)
 - **Sprint 2 Planning (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning-20260717_200538-Meeting%20Recording.mp4) · [YouTube](https://www.youtube.com/watch?v=HC-akCiAtB4) · [Slides (PPTX)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning%20Meeting.pptx)
+- **Sprint 3 Planning (recording)** — _TODO: Download (GitHub) · YouTube link_
 
 ### Retrospectives
 
 - **Sprint 1 Retrospective (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4) · [YouTube](https://www.youtube.com/watch?v=ovlv6IYbElw)
+- **Sprint 3 Retrospective (recording)** — _TODO: Download (GitHub) · YouTube link_
 
 ### Team Working Agreement
 
@@ -118,16 +173,19 @@ The team maintains a working agreement covering meeting cadence and location, ex
 
 - **Conceptual Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Comprehensive%20Systems%20Architecture.png)
 - **Sequence Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sequence_Diagram.png)
+- **Class Diagram (UML Diagram)** — _TODO: GitHub link_
+- **Use Case Diagram** — _TODO: GitHub link_
+- **Entity Relationship (ER) Diagram** _(supplementary)_ — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/ER%20Diagram.png)
 
 ## Additional Project Artifacts
 
-### Product Personas
+### Product Personas (at least 3)
 
-- **William Court, Student** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Student.pdf)
-- **Isabelle Johnson, Advisor** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Advisor.pdf)
-- **Michael Rodriguez, Administrator** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Administrator.pdf)
+- **Persona 1 — William Court, Student** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Student.pdf)
+- **Persona 2 — Isabelle Johnson, Advisor** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Advisor.pdf)
+- **Persona 3 — Michael Rodriguez, Administrator** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Personas/Administrator.pdf)
 
-### User Stories
+### User Stories w/ Acceptance Criteria
 
 - **View User Stories Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint1_UserStories-Bella.pdf)
 - **View User Stories Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint1_UserStories-Bella.xlsx)
@@ -143,4 +201,5 @@ The team maintains a working agreement covering meeting cadence and location, ex
 - **View Test Cases Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AIExtraction_Test_Cases-Bella.xlsx)
 
 ### AI Disclosure
-- **Claude Cowork was used to organize the Wiki page into a format that meets checklist requirements. The model used was Opus 4.8.**
+
+- Claude Cowork was used to organize the Wiki page into a format that meets checklist requirements. The model used was Claude Opus 5.
