@@ -89,8 +89,8 @@ _Icons: refer to https://devicon.dev_
 - **Download Deliverable 2 Presentation Video** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4)
 - **2b) Deliverable 2 Presentation Slide as PowerPoint** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Copy%20of%20EDIT_Sprint%201%20Presentation%20%26%20Retrospective.pptx)
 - **Deliverable 2 Presentation Slide as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.pdf)
-- **2c) Prototype** — _TODO: add link to the prototype_
-- **2d) Demo** — _TODO: add demo link (both YouTube and GitHub)_
+- **2c) Prototype** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AI%20demo%20video%20-%20Bella.mp4) · [Youtube](https://www.youtube.com/watch?v=san80JdOArs)
+- **2d) Demo** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint1FrontEndPresent.mp4) · [YouTube](https://www.youtube.com/watch?v=4yv4dSYWvjY)
 - **2e) Sprint 1 Source Code** — [GitHub repository](https://github.com/htmw/CS691-Summer2026-Team1)
 
 ### Sprint Burndown Charts and Completed Tasks
