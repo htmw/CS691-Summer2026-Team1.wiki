@@ -132,15 +132,6 @@ _Icons: refer to https://devicon.dev_
 - **Download Deliverable 3 Presentation Video** — _TODO: GitHub link (max 20 min)_
 - **3b) Deliverable 3 Presentation Slide as PowerPoint** — _TODO: GitHub link_
 - **Deliverable 3 Presentation Slide as PDF** — _TODO: GitHub link_
-- **3c) Demo** — _TODO: YouTube link · GitHub link_
-- **3d) Sprint 2 Source Code** — _TODO: link to the Sprint 2 source code (tag/branch/commit)_
-
-#### Sprint 3
-
-- **4a) Watch Deliverable 4 Presentation Video** — _TODO: YouTube link (max 20 min)_
-- **Download Deliverable 4 Presentation Video** — _TODO: GitHub link (max 20 min)_
-- **4b) Deliverable 4 Presentation Slide as PowerPoint** — _TODO: GitHub link_
-- **Deliverable 4 Presentation Slide as PDF** — _TODO: GitHub link_
 - **4c) MVP Demo** — _TODO: YouTube link · GitHub link_
 - **4d) MVP Source Code** — _TODO: link to the final MVP source code (tag/release)_
 
@@ -149,13 +140,11 @@ _Icons: refer to https://devicon.dev_
 - **Sprint 0 Burndown Chart and Completed Tasks** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Sprint%200%20Tasks%20%26%20Burn%20Rate.xlsx)
 - **Sprint 1 Burndown Chart and Completed Tasks** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Tasks%20%26%20Burn%20Rate.xlsx)
 - **Sprint 2 Burndown Chart and Completed Tasks** — _TODO: GitHub link_
-- **Sprint 3 Burndown Chart and Completed Tasks** — _TODO: GitHub link_
 
 ### Sprint Planning
 
 - **Sprint 1 Planning (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Sprint%201%20Planning%20Session.mp4) · [YouTube](https://www.youtube.com/watch?v=o9L7gahv2Tk) · [Slides (PPTX)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Planning%20%26%20Meeting.pptx)
 - **Sprint 2 Planning (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning-20260717_200538-Meeting%20Recording.mp4) · [YouTube](https://www.youtube.com/watch?v=HC-akCiAtB4) · [Slides (PPTX)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Planning%20Meeting.pptx)
-- **Sprint 3 Planning (recording)** — _TODO: Download (GitHub) · YouTube link_
 
 ### Retrospectives
 
