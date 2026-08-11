@@ -176,18 +176,18 @@ The team maintains a working agreement covering meeting cadence and location, ex
 
 ### User Stories w/ Acceptance Criteria
 
-- **View User Stories Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint1_UserStories-Bella.pdf)
-- **View User Stories Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint1_UserStories-Bella.xlsx)
+- **View User Stories Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/sprint2_user_stories_ai_bella.pdf)
+- **View User Stories Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/sprint2_user_stories_ai_bella.xlsx)
 
 ### Acceptance Criteria
 
-- **View Acceptance Criteria Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AIExtraction_Acceptance_Criteria-Bella_pdf.pdf)
-- **View Acceptance Criteria Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AIExtraction_Acceptance_Criteria-Bella.xlsx)
+- **View Acceptance Criteria Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/sprint2_acceptance_criteria_ai_bella.pdf)
+- **View Acceptance Criteria Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/sprint2_acceptance_criteria_ai_bella.xlsx)
 
 ### Application Test Cases
 
-- **View Test Cases Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AIExtraction_Test_Cases-Bella_pdf.pdf)
-- **View Test Cases Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/AIExtraction_Test_Cases-Bella.xlsx)
+- **View Test Cases Spreadsheet as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/sprint2_test_cases_ai_bella.pdf)
+- **View Test Cases Spreadsheet as Excel Workbook** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/sprint2_test_cases_1_ai_bella.xlsx)
 
 ### AI Disclosure
 
