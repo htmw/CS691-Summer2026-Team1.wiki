@@ -163,7 +163,7 @@ The team maintains a working agreement covering meeting cadence and location, ex
 - **Conceptual Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Comprehensive%20Systems%20Architecture.png)
 - **Sequence Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sequence_Diagram.png)
 - **Class Diagram (UML Diagram)** — _TODO: GitHub link_
-- **Use Case Diagram** — _TODO: GitHub link_
+- **Use Case Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/use_case_diagram.png)
 - **Entity Relationship (ER) Diagram** _(supplementary)_ — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/ER%20Diagram.png)
 
 ## Additional Project Artifacts
