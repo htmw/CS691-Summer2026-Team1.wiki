@@ -79,7 +79,7 @@ _Icons: refer to https://devicon.dev_
 ### Final MVP Demo
 
 - **Watch MVP Demo Video** — [YouTube](https://youtu.be/mPa3wUSDoNY)
-- **Download MVP Demo Video** — _TODO: GitHub link (max 20 min)_
+- **Download MVP Demo Video** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/IAPO%20-%20Sprint%202%20Live%20Demo.mp4)
 
 ### Application Manuals
 
@@ -129,17 +129,17 @@ _Icons: refer to https://devicon.dev_
 > _Sprint 2 and Sprint 3 were merged into a single combined sprint. The Deliverable 3 artifacts below are drawn from that combined sprint._
 
 - **3a) Watch Deliverable 3 Presentation Video** — [YouTube](https://youtu.be/VP7xTcQq7sQ)
-- **Download Deliverable 3 Presentation Video** — _TODO: GitHub link (max 20 min)_
-- **3b) Deliverable 3 Presentation Slide as PowerPoint** — _TODO: GitHub link_
-- **Deliverable 3 Presentation Slide as PDF** — _TODO: GitHub link_
-- **4c) MVP Demo** — [YouTube](https://youtu.be/mPa3wUSDoNY) · _TODO: GitHub link_
-- **4d) MVP Source Code** — _TODO: link to the final MVP source code (tag/release)_
+- **Download Deliverable 3 Presentation Video** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/IAPO%20Sprint%202%20Presentation.mp4)
+- **3b) Deliverable 3 Presentation Slide as PowerPoint** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Presentation.pptx)
+- **Deliverable 3 Presentation Slide as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Sprint%202%20Presentation.pdf)
+- **4c) MVP Demo** — [YouTube](https://youtu.be/mPa3wUSDoNY) · [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/IAPO%20-%20Sprint%202%20Live%20Demo.mp4)
+- **4d) MVP Source Code** — [v1.0.0](https://github.com/htmw/CS691-Summer2026-Team1/releases/tag/v1.0.0)
 
 ### Sprint Burndown Charts and Completed Tasks
 
 - **Sprint 0 Burndown Chart and Completed Tasks** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint0/Sprint%200%20Tasks%20%26%20Burn%20Rate.xlsx)
 - **Sprint 1 Burndown Chart and Completed Tasks** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Tasks%20%26%20Burn%20Rate.xlsx)
-- **Sprint 2 Burndown Chart and Completed Tasks** — _TODO: GitHub link_
+- **Sprint 2 Burndown Chart and Completed Tasks** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Burndown%20%26%20Completed%20Tasks.xlsx)
 
 ### Sprint Planning
 
@@ -149,7 +149,7 @@ _Icons: refer to https://devicon.dev_
 ### Retrospectives
 
 - **Sprint 1 Retrospective (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4) · [YouTube](https://www.youtube.com/watch?v=ovlv6IYbElw)
-- **Sprint 2 Retrospective (recording)** — _TODO: Download (GitHub) · [YouTube](https://youtu.be/dgDyAbiZTH8)
+- **Sprint 2 Retrospective (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/IAPO%20-%20Sprint%202%20Retrospective.mp4) · [YouTube](https://youtu.be/dgDyAbiZTH8)
 
 ### Team Working Agreement
 
@@ -162,7 +162,6 @@ The team maintains a working agreement covering meeting cadence and location, ex
 
 - **Conceptual Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/IAPO%20Comprehensive%20Systems%20Architecture.png)
 - **Sequence Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sequence_Diagram.png)
-- **Class Diagram (UML Diagram)** — _TODO: GitHub link_
 - **Use Case Diagram** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/use_case_diagram.png)
 - **Entity Relationship (ER) Diagram** _(supplementary)_ — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/ER%20Diagram.png)
 
