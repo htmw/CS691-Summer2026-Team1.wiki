@@ -149,7 +149,7 @@ _Icons: refer to https://devicon.dev_
 ### Retrospectives
 
 - **Sprint 1 Retrospective (recording)** — [Download (GitHub)](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint1/Sprint%201%20Presentation%20%26%20Retrospective.mp4) · [YouTube](https://www.youtube.com/watch?v=ovlv6IYbElw)
-- **Sprint 2 Retrospective (recording)** — _TODO: Download (GitHub) · YouTube link_
+- **Sprint 2 Retrospective (recording)** — _TODO: Download (GitHub) · [YouTube](https://youtu.be/dgDyAbiZTH8)
 
 ### Team Working Agreement
 
