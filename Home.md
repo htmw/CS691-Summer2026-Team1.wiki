@@ -78,7 +78,7 @@ _Icons: refer to https://devicon.dev_
 
 ### Final MVP Demo
 
-- **Watch MVP Demo Video** — _TODO: YouTube link (max 20 min)_
+- **Watch MVP Demo Video** — [YouTube](https://youtu.be/mPa3wUSDoNY)
 - **Download MVP Demo Video** — _TODO: GitHub link (max 20 min)_
 
 ### Application Manuals
@@ -128,11 +128,11 @@ _Icons: refer to https://devicon.dev_
 
 > _Sprint 2 and Sprint 3 were merged into a single combined sprint. The Deliverable 3 artifacts below are drawn from that combined sprint._
 
-- **3a) Watch Deliverable 3 Presentation Video** — _TODO: YouTube link (max 20 min)_
+- **3a) Watch Deliverable 3 Presentation Video** — [YouTube](https://youtu.be/VP7xTcQq7sQ)
 - **Download Deliverable 3 Presentation Video** — _TODO: GitHub link (max 20 min)_
 - **3b) Deliverable 3 Presentation Slide as PowerPoint** — _TODO: GitHub link_
 - **Deliverable 3 Presentation Slide as PDF** — _TODO: GitHub link_
-- **4c) MVP Demo** — _TODO: YouTube link · GitHub link_
+- **4c) MVP Demo** — [YouTube](https://youtu.be/mPa3wUSDoNY) · _TODO: GitHub link_
 - **4d) MVP Source Code** — _TODO: link to the final MVP source code (tag/release)_
 
 ### Sprint Burndown Charts and Completed Tasks
