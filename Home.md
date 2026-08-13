@@ -85,8 +85,8 @@ _Icons: refer to https://devicon.dev_
 
 #### User Manual
 
-- **View User Manual as PDF** — _TODO: GitHub link_
-- **Download User Manual as Word Document** — _TODO: GitHub link_
+- **View User Manual as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/User%20Manual.pdf)
+- **Download User Manual as Word Document** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/User%20Manual.docx)
 
 #### Deployment Manual
 
@@ -95,13 +95,13 @@ _Icons: refer to https://devicon.dev_
 
 #### API Documentation
 
-- **View API Documentation as PDF** — _TODO: GitHub link_
-- **Download API Documentation as Word Document** — _TODO: GitHub link_
+- **View API Documentation as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/API%20References.pdf)
+- **Download API Documentation as Word Document** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/API%20References.docx)
 
 #### Intelligent Academic Path Optimizer Technical Paper
 
-- **View Technical Paper as PDF** — _TODO: GitHub link_
-- **Download Technical Paper as Word Document** — _TODO: GitHub link_
+- **View Technical Paper as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Technical%20Paper.pdf)
+- **Download Technical Paper as Word Document** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Technical%20Paper.docx)
 
 ## CS691 Deliverables
 
