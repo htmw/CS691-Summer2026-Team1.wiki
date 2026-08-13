@@ -90,8 +90,8 @@ _Icons: refer to https://devicon.dev_
 
 #### Deployment Manual
 
-- **View Deployment Manual as PDF** — _TODO: GitHub link_
-- **Download Deployment Manual as Word Document** — _TODO: GitHub link_
+- **View Deployment Manual as PDF** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Deployment%20Manual.pdf)
+- **Download Deployment Manual as Word Document** — [GitHub](https://github.com/htmw/CS691-Summer2026-Team1/blob/main/Documents/Sprint2/Deployment%20Manual.docx)
 
 #### API Documentation
 
