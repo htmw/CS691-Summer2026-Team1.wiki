@@ -193,3 +193,4 @@ The team maintains a working agreement covering meeting cadence and location, ex
 - Claude Cowork was used to organize the Wiki page into a format that meets checklist requirements. The model used was Claude Opus 5.
 - Claude was used to generate the use case diagram. The model used was Claude Opus 5.
 - Lucidchart was used to generate the conceptual diagram.
+- Wispr Flow was used as a dictation tool to write out parts of the wiki page at an increased typing speed.
